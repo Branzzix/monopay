@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div id="particles-js"></div>
+<div class="bg"></div>
+
+<section class="hero">
+  <div class="card">
+    <h1 class="title">Payment Method</h1>
+
+    <img src="assets/qris.png" class="qris" alt="QRIS">
+
+    <a href="assets/qris.png" download>
+      <button class="main-btn">Unduh QRIS</button>
+    </a>
+
+    <div class="pay-box non-clickable">
+      <div class="pay-info">
+        <h3>QRIS</h3>
+        <p>Scan QR untuk pembayaran</p>
+      </div>
+    </div>
+
+    <div class="pay-box" onclick="copyDana()">
+      <div class="pay-info">
+        <h3>DANA</h3>
+        <p>A/N Ardi** K***** R*******</p>
+        <p id="dana">082228286802</p>
+      </div>
+      <i class="fa-regular fa-copy copy-icon"></i>
+    </div>
+
+    <div class="pay-box" onclick="copyGopay()">
+      <div class="pay-info">
+        <h3>GOPAY</h3>
+        <p>A/N Branzz Store</p>
+        <p id="gopay">082228286802</p>
+      </div>
+      <i class="fa-regular fa-copy copy-icon"></i>
+    </div>
+
+    <a href="index.html">
+      <button class="main-btn secondary-btn">Back</button>
+    </a>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 45 },
+    color: { value: "#ffffff" },
+    shape: { type: "circle" },
+    opacity: { value: 0.3 },
+    size: { value: 3 },
+    move: { enable: true, speed: 1 }
+  }
+});
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

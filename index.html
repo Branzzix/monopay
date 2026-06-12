@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MonoPay</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div id="particles-js"></div>
+<div class="bg"></div>
+
+<audio id="music" loop>
+  <source src="assets/aboutyou.mp3" type="audio/mp3">
+</audio>
+
+<div class="music-btn" onclick="toggleMusic()">
+  <i class="fa-solid fa-music"></i>
+</div>
+
+<nav>
+  <div class="logo">MONOPAY</div>
+  <a href="payment.html">
+    <button>Payment</button>
+  </a>
+</nav>
+
+<section class="hero">
+  <div class="card">
+    <img src="assets/profile.jpg" class="profile" alt="Profile">
+    <h1>Khalil Gybrant</h1>
+    <p class="tag">Payment Website</p>
+    
+    <div class="online">Online</div>
+
+    <div class="box">
+      <i class="fa-solid fa-envelope"></i>
+      <span>gybrantroam@gmail.com</span>
+    </div>
+
+    <div class="box">
+      <i class="fa-solid fa-gamepad"></i>
+      <span>Riding • Gaming • Editing</span>
+    </div>
+
+    <div class="box">
+      <i class="fa-solid fa-music"></i>
+      <span>About You - The 1975</span>
+    </div>
+
+    <a href="payment.html">
+      <button class="main-btn">Open Payment</button>
+    </a>
+
+    <div class="socials">
+      <a href="https://instagram.com/gybrant_101" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://tiktok.com/@branzz505" target="_blank">
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+      <a href="https://wa.me/6282228286802" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <a href="https://youtube.com/@Branzzixoffc" target="_blank">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+<script>
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 45 },
+    color: { value: "#ffffff" },
+    shape: { type: "circle" },
+    opacity: { value: 0.3 },
+    size: { value: 3 },
+    move: { enable: true, speed: 1 }
+  }
+});
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>
